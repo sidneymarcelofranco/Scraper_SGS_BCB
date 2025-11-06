@@ -4,11 +4,15 @@ using EngDadosScraper.Services;
 using EngDadosScraper.Dictionary;
 using EngDadosScraper.Utils;
 
-var config = new ConfigLoader().Configuration;
+// Configurar log incremental
+Logger.ConfigurarLogArquivo();
 
+// Mostrar estatísticas do histórico
+Logger.MostrarEstatisticasLog();
+
+var config = new ConfigLoader().Configuration;
 var services = new ServiceCollection();
 
-// Configurar HttpClient básico (headers serão adicionados no BcbClient)
 services.AddSingleton<HttpClient>(provider =>
 {
     var client = new HttpClient();
@@ -27,10 +31,21 @@ var manager = provider.GetRequiredService<UpdateManager>();
 
 try
 {
+    Console.WriteLine("Iniciando coleta BCB...");
+    Logger.Info("INICIANDO COLETA DE SÉRIES BCB");
+    
     await manager.ExecutarAsync();
-    Logger.Info("Execução concluída com sucesso.");
+    
+    Console.ForegroundColor = ConsoleColor.Green;
+    Console.WriteLine("Execução concluída!");
+    Console.ResetColor();
+    
+    Logger.FinalizarLog("SUCESSO");
 }
 catch (Exception ex)
 {
-    Logger.Erro("Erro durante a execução", ex);
+    Console.WriteLine($"ERRO: {ex.Message}");
+    Logger.Erro("Falha crítica na execução", ex);
+    Logger.FinalizarLog("ERRO");
+    Environment.Exit(1);
 }
