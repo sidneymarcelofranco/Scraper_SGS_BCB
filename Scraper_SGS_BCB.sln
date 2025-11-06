@@ -2,7 +2,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EngDadosScraper", "EngDadosScraper\EngDadosScraper.csproj", "{C0ABEC49-CB5A-44C2-A05F-FC8DCE9406BB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EngDadosScraper", "Scraper\EngDadosScraper.csproj", "{C035EFDE-95ED-ABB7-C090-6FC32B3445D4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -10,15 +10,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{C0ABEC49-CB5A-44C2-A05F-FC8DCE9406BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{C0ABEC49-CB5A-44C2-A05F-FC8DCE9406BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{C0ABEC49-CB5A-44C2-A05F-FC8DCE9406BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{C0ABEC49-CB5A-44C2-A05F-FC8DCE9406BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C035EFDE-95ED-ABB7-C090-6FC32B3445D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C035EFDE-95ED-ABB7-C090-6FC32B3445D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C035EFDE-95ED-ABB7-C090-6FC32B3445D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C035EFDE-95ED-ABB7-C090-6FC32B3445D4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {C3C4CB59-B074-4AE5-BF26-5FA6D02A714E}
+		SolutionGuid = {62C4ED95-AB2C-4B46-BFCF-9848C5030592}
 	EndGlobalSection
 EndGlobal
