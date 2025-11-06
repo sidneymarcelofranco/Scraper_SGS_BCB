@@ -12,11 +12,18 @@ namespace EngDadosScraper.Dictionary
                 Directory.CreateDirectory(diretorio);
             }
 
-            using var writer = new StreamWriter(caminho);
+            using var writer = new StreamWriter(caminho, false, System.Text.Encoding.UTF8);
+            
+            // Header do CSV conforme especificação do teste
             writer.WriteLine("id_unico,description,file_path");
+            
             foreach (var meta in metadados)
             {
-                writer.WriteLine($"{meta.IdUnico},{meta.Description},{meta.FilePath}");
+                // Escapar aspas duplas na descrição se houver
+                var descricaoEscapada = meta.Description?.Replace("\"", "\"\"") ?? "";
+                
+                // Formato: id_unico,description,file_path
+                writer.WriteLine($"{meta.IdUnico},\"{descricaoEscapada}\",{meta.FilePath}");
             }
         }
     }
