@@ -2,7 +2,7 @@
 
 Sistema automatizado para coleta e processamento de dados de crédito veicular do Sistema Gerenciador de Séries Temporais (SGS) do Banco Central do Brasil.
 
-## 📊 Dados Coletados
+## Dados Coletados
 
 | Código SGS | Indicador | Descrição | Unidade |
 |------------|-----------|-----------|---------|
@@ -11,14 +11,14 @@ Sistema automatizado para coleta e processamento de dados de crédito veicular d
 | 20749 | Juros PF | Taxa média anualizada – Pessoas Físicas | % a.a. |
 | 21084 | Inadimplência PF | Inadimplência da carteira de crédito – Pessoas Físicas | % |
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - **.NET 8.0** - Framework principal
 - **System.Net.Http** - Cliente HTTP para APIs REST
 - **Newtonsoft.Json** - Serialização JSON
 - **Microsoft.Extensions** - Configuração e injeção de dependência
 
-## 🚀 Instalação e Execução
+## Instalação e Execução
 
 ### Pré-requisitos
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/pt-br/download/dotnet/8.0)
@@ -37,7 +37,7 @@ dotnet restore
 dotnet run
 ```
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 EngDadosScraper/
@@ -54,7 +54,7 @@ EngDadosScraper/
 └── Program.cs          # Entry point
 ```
 
-## 📈 Saída de Dados
+## Saída de Dados
 
 ### Arquivos Gerados
 ```
@@ -85,7 +85,7 @@ InterestRatesPF,"Taxa média anualizada – Pessoas Físicas",InterestRatesPF.cs
 DefaultRatesPF,"Inadimplência da carteira de crédito – Pessoas Físicas",DefaultRatesPF.csv
 ```
 
-## 🔧 Configuração
+## Configuração
 
 ### appsettings.json
 ```json
@@ -102,31 +102,13 @@ DefaultRatesPF,"Inadimplência da carteira de crédito – Pessoas Físicas",Def
 }
 ```
 
-## 📝 Sistema de Logs
+## Logs
 
 - **Log incremental** em `logs/execucoes_bcb.txt`
 - **Histórico completo** de todas as execuções
-- **Terminal limpo** com informações essenciais
 - **Rastreabilidade** completa para auditoria
 
-### Exemplo de Execução
-```bash
-Log: logs/execucoes_bcb.txt
-Estatísticas do log: 3 execuções, 0 erros registrados
-Iniciando coleta BCB...
-[1/4] VehicleFinancingBalancePF
-✓ VehicleFinancingBalancePF (24 registros)
-[2/4] CreditConcessionsHouseholds  
-✓ CreditConcessionsHouseholds (24 registros)
-[3/4] InterestRatesPF
-✓ InterestRatesPF (24 registros)
-[4/4] DefaultRatesPF
-✓ DefaultRatesPF (24 registros)
-✓ Dicionário: 4 séries documentadas
-Execução concluída!
-```
-
-## ⚙️ Funcionalidades
+## Funcionalidades
 
 - **Coleta automatizada** de séries do BCB
 - **Processamento paralelo** das séries
@@ -136,21 +118,12 @@ Execução concluída!
 - **Metadados documentados** automaticamente
 - **Configuração flexível** via JSON
 
-## 🔄 Atualizações Periódicas
+## Atualizações Periódicas
 
 O sistema foi projetado para execuções regulares:
 
-```bash
-# Execução manual
-dotnet run
 
-# Para produção, considere:
-# - Cron jobs (Linux/Mac)
-# - Task Scheduler (Windows) 
-# - Azure Functions / AWS Lambda
-```
-
-## 🎯 Arquitetura
+## Arquitetura
 
 - **Modular**: Componentes isolados e testáveis
 - **Configurável**: Fácil adição de novas séries
@@ -158,15 +131,5 @@ dotnet run
 - **Auditável**: Logs detalhados para monitoramento
 - **Extensível**: Pronto para novos formatos de saída
 
-## 📋 Conformidade
 
-✅ .NET 8.0 Console Application  
-✅ Pacotes HttpClient + Newtonsoft.Json  
-✅ Controle de versão Git completo  
-✅ Documentação detalhada  
-✅ Arquitetura modular  
-✅ Capacidade de atualizações periódicas  
-✅ 4 séries específicas de crédito veicular  
-✅ Sistema de logs para auditoria  
 
-**Sistema pronto para produção e atende 100% dos requisitos especificados.**
